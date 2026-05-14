@@ -57,26 +57,235 @@ https://github.com/dualdiagnosis-ai/shdoc
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-the-project">About The Project</a>
+      <a href="#1-evidence-based-therapy-frameworks">Evidence‑Based Therapy Frameworks</a>
       <ul>
-        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#11-core-therapy-modalities">Core Therapy Modalities</a></li>
+        <li><a href="#12-free-learning-sources-for-the-therapy-modalities">Free Learning Sources for the Therapy Modalities</a></li>
+        <li><a href="#13-the-four-dbt-skill-modules">The Four DBT Skill Modules</a></li>
+        <li><a href="#14-free-learning-sources-for-the-four-dbt-modules">Free Learning Sources for the Four DBT Modules</a></li>
+        <li><a href="#15-core-dbt-skills-and-acronyms-mentioned-throughout-this-guide">Core DBT Skills and Acronyms Mentioned Throughout This Guide</a></li>
+        <li><a href="#16-free-learning-sources-for-the-core-dbt-skills">Free Learning Sources for the Core DBT Skills</a></li>
       </ul>
     </li>
     <li>
-      <a href="#getting-started">Getting Started</a>
+      <a href="#2-mobile-apps">Mobile Apps</a>
       <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
+        <li><a href="#21-dbt-specific-apps">DBT‑Specific Apps</a></li>
+        <li><a href="#22-free-learning-sources-for-dbt-specific-apps">Free Learning Sources for DBT‑Specific Apps</a></li>
+        <li><a href="#23-bpd-specific-trackers-and-diary-apps">BPD‑Specific Trackers and Diary Apps</a></li>
+        <li><a href="#24-free-learning-sources-for-bpd-specific-trackers-and-diary-apps">Free Learning Sources for BPD‑Specific Trackers and Diary Apps</a></li>
+        <li><a href="#25-self-harm-urge-and-distress-management-apps">Self‑Harm Urge & Distress‑Management Apps</a></li>
+        <li><a href="#26-free-learning-sources-for-self-harm-urge-and-distress-management-apps">Free Learning Sources for Self‑Harm Urge & Distress‑Management Apps</a></li>
+        <li><a href="#27-mindfulness-meditation-and-grounding-apps">Mindfulness, Meditation & Grounding Apps</a></li>
+        <li><a href="#28-cbt--act-multi-purpose-mental-health-apps">CBT / ACT Multi‑Purpose Mental‑Health Apps</a></li>
+        <li><a href="#29-journaling-and-reflective-writing-apps">Journaling & Reflective Writing Apps</a></li>
+        <li><a href="#210-ai-powered-mental-health-chatbots">AI‑Powered Mental‑Health Chatbots</a></li>
+        <li><a href="#211-important-caution-on-ai-apps">Important Caution on AI Apps</a></li>
+        <li><a href="#212-crisis-and-safety-planning-apps">Crisis & Safety‑Planning Apps</a></li>
+        <li><a href="#213-best-free-companion-resources-in-this-section">Best Free Companion Resources in This Section</a></li>
+        <li><a href="#214-suggested-use">Suggested Use</a></li>
       </ul>
     </li>
+    <li>
+      <a href="#3-online-therapy-and-telehealth-platforms">Online Therapy & Telehealth Platforms</a>
+      <ul>
+        <li><a href="#31-general-online-therapy-platforms">General Online Therapy Platforms</a></li>
+        <li><a href="#32-dbt-focused-and-intensive-programmes">DBT‑Focused & Intensive Programmes</a></li>
+        <li><a href="#33-free-learning-sources-for-the-platforms-in-this-section">Free Learning Sources for the Platforms in This Section</a></li>
+        <li><a href="#34-how-to-choose-between-these-platforms">How to Choose Between These Platforms</a></li>
+        <li><a href="#35-important-caveats">Important Caveats</a></li>
+        <li><a href="#36-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#4-websites-and-online-educational-platforms">Websites & Online Educational Platforms</a>
+      <ul>
+        <li><a href="#41-dedicated-dbt-and-bpd-resource-sites">Dedicated DBT & BPD Resource Sites</a></li>
+        <li><a href="#42-bpd-organisations-and-non-profits">BPD Organisations & Non‑Profits</a></li>
+        <li><a href="#43-free-learning-sources-for-the-organisations-in-this-section">Free Learning Sources for the Organisations in This Section</a></li>
+        <li><a href="#44-best-uses-of-the-sites-in-this-section">Best Uses of the Sites in This Section</a></li>
+        <li><a href="#45-important-caveats">Important Caveats</a></li>
+        <li><a href="#46-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#5-online-communities-and-support-groups">Online Communities & Support Groups</a>
+      <ul>
+        <li><a href="#51-reddit-communities">Reddit Communities</a></li>
+        <li><a href="#52-structured-peer-support-groups">Structured Peer Support Groups</a></li>
+        <li><a href="#53-free-learning-sources-for-the-main-groups-in-this-section">Free Learning Sources for the Main Groups in This Section</a></li>
+        <li><a href="#54-how-to-use-these-communities-safely">How to Use These Communities Safely</a></li>
+        <li><a href="#55-important-caveats-1">Important Caveats</a></li>
+        <li><a href="#56-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#6-podcasts">Podcasts</a>
+      <ul>
+        <li><a href="#61-bpd-and-dbt-focused-podcasts">BPD & DBT‑Focused Podcasts</a></li>
+        <li><a href="#62-broader-podcast-categories-worth-including-in-the-full-guide">Broader Podcast Categories Worth Including</a></li>
+        <li><a href="#63-free-learning-sources-for-the-podcasts-in-this-section">Free Learning Sources for the Podcasts in This Section</a></li>
+        <li><a href="#64-best-uses-for-podcasts-in-this-guide-context">Best Uses for Podcasts in This Guide Context</a></li>
+        <li><a href="#65-important-caveats-2">Important Caveats</a></li>
+        <li><a href="#66-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#7-youtube-channels-and-video-resources">YouTube Channels & Video Resources</a>
+      <ul>
+        <li><a href="#71-verified-youtube-channels-and-video-resources">Verified YouTube Channels & Video Resources</a></li>
+        <li><a href="#72-free-learning-sources-for-the-main-video-resources">Free Learning Sources for the Main Video Resources</a></li>
+        <li><a href="#73-best-uses-for-video-in-this-guide-context">Best Uses for Video in This Guide Context</a></li>
+        <li><a href="#74-important-caveats-3">Important Caveats</a></li>
+        <li><a href="#75-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#8-books-and-workbooks">Books & Workbooks</a>
+      <ul>
+        <li><a href="#81-for-people-with-bpd-or-bpd-traits">For People with BPD or BPD Traits</a></li>
+        <li><a href="#82-for-loved-ones-family-and-adult-children">For Loved Ones, Family & Adult Children</a></li>
+        <li><a href="#83-free-learning-sources-and-book-discovery-links">Free Learning Sources & Book Discovery Links</a></li>
+        <li><a href="#84-how-to-choose-between-the-books-in-this-section">How to Choose Between the Books in This Section</a></li>
+        <li><a href="#85-important-caveats-4">Important Caveats</a></li>
+        <li><a href="#86-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#9-psychology-tools-frameworks-and-worksheets">Psychology Tools, Frameworks & Worksheets</a>
+      <ul>
+        <li><a href="#91-core-dbt-skill-frameworks">Core DBT Skill Frameworks</a></li>
+        <li><a href="#92-free-learning-sources-for-the-dbt-skills">Free Learning Sources for the DBT Skills</a></li>
+        <li><a href="#93-dbt-chain-analysis">DBT Chain Analysis</a>
+          <ul>
+            <li><a href="#931-main-parts-of-a-chain-analysis">Main Parts of a Chain Analysis</a></li>
+            <li><a href="#932-why-chain-analysis-matters">Why Chain Analysis Matters</a></li>
+          </ul>
+        </li>
+        <li><a href="#94-schema-therapy-tools-and-frameworks">Schema Therapy Tools & Frameworks</a>
+          <ul>
+            <li><a href="#941-common-schema-themes-relevant-to-bpd">Common Schema Themes Relevant to BPD</a></li>
+            <li><a href="#942-free-learning-sources-for-schema-therapy">Free Learning Sources for Schema Therapy</a></li>
+          </ul>
+        </li>
+        <li><a href="#95-situation-specific-coping-toolbox">Situation‑Specific Coping Toolbox</a></li>
+        <li><a href="#96-free-worksheet-platforms">Free Worksheet Platforms</a></li>
+        <li><a href="#97-important-caveats-5">Important Caveats</a></li>
+        <li><a href="#98-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#10-online-courses-and-structured-learning">Online Courses & Structured Learning</a>
+      <ul>
+        <li><a href="#101-consumer-and-self-help-learning-options">Consumer & Self‑Help Learning Options</a></li>
+        <li><a href="#102-clinician-and-professional-training-options">Clinician & Professional Training Options</a></li>
+        <li><a href="#103-free-learning-sources-for-the-main-options-in-this-section">Free Learning Sources for the Main Options in This Section</a></li>
+        <li><a href="#104-how-to-choose-between-these-options">How to Choose Between These Options</a></li>
+        <li><a href="#105-important-caveats-6">Important Caveats</a></li>
+        <li><a href="#106-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#11-ehealth-and-digital-therapy-programs">eHealth & Digital Therapy Programs</a>
+      <ul>
+        <li><a href="#111-schema-therapy-based-digital-programmes">Schema‑Therapy‑Based Digital Programmes</a></li>
+        <li><a href="#112-dbt-related-digital-adjuncts">DBT‑Related Digital Adjuncts</a></li>
+        <li><a href="#113-ai-based-and-experimental-support-tools">AI‑Based & Experimental Support Tools</a></li>
+        <li><a href="#114-free-learning-sources-for-the-programmes-in-this-section">Free Learning Sources for the Programmes in This Section</a></li>
+        <li><a href="#115-what-these-tools-are-best-for">What These Tools Are Best For</a></li>
+        <li><a href="#116-important-caveats-7">Important Caveats</a></li>
+        <li><a href="#117-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#12-crisis-and-safety-resources">Crisis & Safety Resources</a>
+      <ul>
+        <li><a href="#121-hotlines-and-immediate-help">Hotlines & Immediate Help</a></li>
+        <li><a href="#122-safety-planning-tools">Safety‑Planning Tools</a></li>
+        <li><a href="#123-what-a-good-safety-plan-usually-includes">What a Good Safety Plan Usually Includes</a></li>
+        <li><a href="#124-free-learning-sources-for-the-main-crisis-resources">Free Learning Sources for the Main Crisis Resources</a></li>
+        <li><a href="#125-how-to-use-this-section">How to Use This Section</a></li>
+        <li><a href="#126-important-caveats-8">Important Caveats</a></li>
+        <li><a href="#127-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#13-complementary-lifestyle-and-holistic-tools">Complementary Lifestyle & Holistic Tools</a>
+      <ul>
+        <li><a href="#131-mindfulness-and-meditation">Mindfulness & Meditation</a></li>
+        <li><a href="#132-movement-and-exercise">Movement & Exercise</a></li>
+        <li><a href="#133-somatic-and-body-based-regulation">Somatic & Body‑Based Regulation</a></li>
+        <li><a href="#134-routine-sleep-and-daily-structure">Routine, Sleep & Daily Structure</a></li>
+        <li><a href="#135-creative-and-reflective-practices">Creative & Reflective Practices</a></li>
+        <li><a href="#136-free-learning-sources-for-the-approaches-in-this-section">Free Learning Sources for the Approaches in This Section</a></li>
+        <li><a href="#137-how-to-use-these-tools-well">How to Use These Tools Well</a></li>
+        <li><a href="#138-important-caveats-9">Important Caveats</a></li>
+        <li><a href="#139-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#14-tools-for-loved-ones-and-partners">Tools for Loved Ones & Partners</a>
+      <ul>
+        <li><a href="#141-family-education-and-skills-programmes">Family Education & Skills Programmes</a></li>
+        <li><a href="#142-books-for-loved-ones-and-family-members">Books for Loved Ones & Family Members</a></li>
+        <li><a href="#143-forums-and-peer-support-spaces-for-loved-ones">Forums & Peer‑Support Spaces for Loved Ones</a></li>
+        <li><a href="#144-free-learning-sources-for-the-main-resources-in-this-section">Free Learning Sources for the Main Resources in This Section</a></li>
+        <li><a href="#145-best-uses-for-the-resources-in-this-section">Best Uses for the Resources in This Section</a></li>
+        <li><a href="#146-important-caveats-10">Important Caveats</a></li>
+        <li><a href="#147-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#15-github-repositories-and-open-source-tools">GitHub Repositories & Open‑Source Tools</a>
+      <ul>
+        <li><a href="#151-best-verified-repositories-and-discovery-paths">Best‑Verified Repositories & Discovery Paths</a></li>
+        <li><a href="#152-recommended-github-search-paths-for-builders">Recommended GitHub Search Paths for Builders</a></li>
+        <li><a href="#153-free-learning-sources-for-the-main-repositories-in-this-section">Free Learning Sources for the Main Repositories in This Section</a></li>
+        <li><a href="#154-best-uses-for-github-in-this-guide-context">Best Uses for GitHub in This Guide Context</a></li>
+        <li><a href="#155-important-caveats-11">Important Caveats</a></li>
+        <li><a href="#156-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#16-gpts-and-ai-tools">GPTs & AI Tools</a>
+      <ul>
+        <li><a href="#161-verified-ai-tools-in-this-section">Verified AI Tools in This Section</a></li>
+        <li><a href="#162-free-learning-sources-for-the-main-tools-in-this-section">Free Learning Sources for the Main Tools in This Section</a></li>
+        <li><a href="#163-best-uses-for-ai-in-this-guide-context">Best Uses for AI in This Guide Context</a></li>
+        <li><a href="#164-important-cautions">Important Cautions</a></li>
+        <li><a href="#165-best-starting-picks-in-this-section">Best Starting Picks in This Section</a></li>
+        <li><a href="#166-suggested-use">Suggested Use</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#17-final-recommendations-by-goal-and-use-case">Final Recommendations by Goal & Use Case</a>
+      <ul>
+        <li><a href="#171-best-starting-picks-by-goal">Best Starting Picks by Goal</a></li>
+        <li><a href="#172-best-picks-by-type-of-person">Best Picks by Type of Person</a></li>
+        <li><a href="#173-best-picks-by-format-preference">Best Picks by Format Preference</a></li>
+        <li><a href="#174-best-minimal-starter-packs">Best Minimal Starter Packs</a>
+          <ul>
+            <li><a href="#1741-minimal-starter-pack-for-someone-with-bpd-traits">Minimal Starter Pack for Someone with BPD Traits</a></li>
+            <li><a href="#1742-minimal-starter-pack-for-loved-ones">Minimal Starter Pack for Loved Ones</a></li>
+            <li><a href="#1743-minimal-starter-pack-for-builders-and-researchers">Minimal Starter Pack for Builders & Researchers</a></li>
+          </ul>
+        </li>
+        <li><a href="#175-best-overall-picks-across-the-whole-guide">Best Overall Picks Across the Whole Guide</a></li>
+        <li><a href="#176-important-caveats">Important Caveats</a></li>
+      </ul>
+    </li>
+    <li><a href="#built-with">Built With</a></li>
+    <li><a href="#getting-started">Getting Started</a></li>
     <li><a href="#usage">Usage</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#contributing">Contributing</a></li>
     <li><a href="#license">License</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li><a href="#useful-content--resources">Useful Content & Resources</a></li>
     <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
+
 
 
 
