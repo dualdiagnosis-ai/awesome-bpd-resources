@@ -2192,7 +2192,80 @@ Don't forget to give the project a star! Thanks again!
 <!-- LICENSE -->
 ## License
 
-Distributed under the Unlicense License. See `LICENSE.txt` for more information.
+> This repository is licensed under the **SHDOC Non-Commercial Attribution Share-Alike & Contribution License v1.0**.
+> 
+> This is a proprietary, source-available, non-commercial licence. It is **not** an open-source licence.
+> 
+> See [`LICENSE.md`](LICENSE.md) for the full terms.
+> 
+> ### What you may do
+> 
+> You may use this repository for **non-commercial purposes only**, including:
+> 
+> - viewing and reading the material;
+> - forking the repository for non-commercial use;
+> - copying and sharing the material for non-commercial use;
+> - adapting, modifying, translating, or remixing the material for non-commercial use;
+> - publishing non-commercial adaptations, provided you follow the attribution and share-alike requirements;
+> - submitting issues, suggestions, corrections, edits, pull requests, and other contributions.
+> 
+> ### What you must do
+> 
+> If you use, fork, adapt, share, publish, promote, or create anything based on this repository, you must:
+> 
+> - give clear attribution to **SHDOC**, **Dual Diagnosis AI / Dual Diagnosis Hub**, and the original repository;
+> - link back to the original repository: https://github.com/dualdiagnosis-ai/shdoc;
+> - keep the licence notice, copyright notice, attribution notice, and safety disclaimers intact;
+> - clearly state when you have modified the material;
+> - release public adaptations under the same licence;
+> - avoid implying that we endorse, sponsor, approve, verify, or are affiliated with your project.
+> 
+> Suggested attribution:
+> 
+> Based on or adapted from SHDOC by Dual Diagnosis AI / Dual Diagnosis Hub.  
+> Original repository: https://github.com/dualdiagnosis-ai/shdoc  
+> Licensed under the SHDOC Non-Commercial Attribution Share-Alike & Contribution License v1.0.
+> 
+> ### What you may not do without permission
+> 
+> You may **not** use this repository commercially unless we give you prior written permission.
+> 
+> Commercial use includes, but is not limited to:
+> 
+> - selling or licensing the material;
+> - using the material in a paid product, paid service, paid course, paid report, paid newsletter, paid app, paid API, paid database, or paid membership;
+> - using the material on a monetised, sponsored, or advertising-supported website, app, platform, or service;
+> - using the material to promote, advertise, market, or provide commercial services;
+> - using the material for business development, lead generation, investor materials, sponsorships, or paid grant deliverables;
+> - using the material in paid healthcare, therapy, mental-health, wellbeing, coaching, counselling, crisis-support, or professional services;
+> - using the material to train, fine-tune, benchmark, evaluate, improve, or operate commercial AI or machine-learning systems.
+> 
+> ### Commercial permission
+> 
+> Commercial use is banned unless you contact us and receive prior written permission.
+> 
+> To request commercial permission, contact us by:
+> 
+> - Email: [info@dualdiagnosis.org.uk](mailto:info@dualdiagnosis.org.uk)
+> - WhatsApp: +44 7545 990335
+> 
+> Contacting us does **not** itself grant permission. Commercial use is only allowed if we expressly approve it in writing.
+> 
+> ### Contributions
+> 
+> By submitting an issue, suggestion, correction, edit, pull request, discussion post, commit, translation, resource entry, or other contribution, you agree that we may use, edit, merge, publish, redistribute, relicense, and integrate your contribution into this repository and related projects.
+> 
+> You must only contribute material that you have the right to submit.
+> 
+> ### Medical, mental-health, and crisis disclaimer
+> 
+> This repository is for general informational and educational purposes only.
+> 
+> It is **not** medical advice, mental-health advice, diagnosis, treatment, psychotherapy, counselling, crisis support, emergency support, legal advice, or a substitute for professional care.
+> 
+> If you use, adapt, or share this material, you must preserve appropriate safety disclaimers and must not present the material as clinically validated, personalised advice, or a substitute for qualified professional support.
+>
+> Please read the [LICENSE.md](LICENSE.md) file for a complete overview of the license used by this project.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -2201,18 +2274,20 @@ Distributed under the Unlicense License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@your_twitter](https://twitter.com/your_username) - email@example.com
+Jon C - [Dual Diagnosis Hub](https://www.dualdiagnosis.org.uk) - info@dualdiagnosis.org.uk
 
-Project Link: [https://github.com/your_username/repo_name](https://github.com/your_username/repo_name)
+### Project Link: 
+
+[https://github.com/dualdiagnosis-ai/awesome-bpd-eupd-resources/tree/main](https://github.com/dualdiagnosis-ai/awesome-bpd-eupd-resources/tree/main)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
 <!-- ACKNOWLEDGMENTS -->
-## Useful Content & Resources
+<!--## Useful Content & Resources
 
-Use this space to list resources you find helpful and would like to give credit to. I've included a few of my favorites to kick things off!
+I'd like to give a special mention to the brave men & women who have to live with BPD/EUPD on a daily basis, and encourage all 
 
 - Research & link to related tools & resources to the GitHub repo I'm creating
 - Use links to Acknowledgments section below to choose licenses, format repo-specific sections, create badges, find out emoi shortcuts & find icons to use
@@ -2220,10 +2295,10 @@ Use this space to list resources you find helpful and would like to give credit 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-
+-->
 
 <!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
+<!--## Acknowledgments
 
 Use this space to list resources you find helpful and would like to give credit to. I've included a few of my favorites to kick things off!
 
@@ -2242,7 +2317,7 @@ Use this space to list resources you find helpful and would like to give credit 
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/othneildrew/Best-README-Template.svg?style=for-the-badge
+<!--[contributors-shield]: https://img.shields.io/github/contributors/othneildrew/Best-README-Template.svg?style=for-the-badge
 [contributors-url]: https://github.com/othneildrew/Best-README-Template/graphs/contributors
 [forks-shield]: https://img.shields.io/github/forks/othneildrew/Best-README-Template.svg?style=for-the-badge
 [forks-url]: https://github.com/othneildrew/Best-README-Template/network/members
@@ -2270,4 +2345,4 @@ Use this space to list resources you find helpful and would like to give credit 
 [Bootstrap.com]: https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white
 [Bootstrap-url]: https://getbootstrap.com
 [JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
-[JQuery-url]: https://jquery.com 
+[JQuery-url]: https://jquery.com -->
