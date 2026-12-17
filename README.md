@@ -15,7 +15,7 @@
 
 
 <!-- TABLE OF CONTENTS -->
-  <summary>Table of Contents</summary>
+## Table of Contents:
   <ol>
     <li>
       <a href="#1-evidence-based-therapy-frameworks">Evidence‑Based Therapy Frameworks</a>
