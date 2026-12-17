@@ -1,4 +1,4 @@
-# Awesome BPD/EUPD Resources: Section 01:
+# Awesome BPD/EUPD Resources (Section 01):
 
 ## 1. Evidence-Based Therapy Frameworks
 
