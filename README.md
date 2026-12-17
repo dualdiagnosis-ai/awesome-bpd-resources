@@ -14,6 +14,49 @@
 
 
 
+
+
+
+
+
+
+<!-- ABOUT THE PROJECT -->
+## About The Project
+
+Welcome to the Awesome BPD/EUPD Resources repository. Curated by the Dual Diagnosis Hub – a not‑for‑profit Lived Experience Recovery Organisation (LERO) – this project exists to connect people living with Borderline/Emotionally Unstable Personality Disorder and those who support them with the tools, communities and knowledge they need to build better lives. Whether you’re navigating mental-health challenges alongside addiction, childhood ACEs or adult trauma, you’ll find guidance tailored to your reality.
+
+### Our mission is multi‑layered:
+
+1. Spotlight the best free and commercial resources for people with BPD/EUPD, including apps, workbooks, courses and crisis tools.
+2. Highlight resources for friends, family members and carers, offering clear guidance to help loved ones understand, support and set healthy boundaries.
+3. Champion anti‑stigma campaigns and education, because changing public perceptions is critical to recovery and inclusion.
+4. Map and explain app types and digital platforms that aid emotional regulation, tracking, mindfulness and self‑help.
+5. Connect people with safe, moderated online communities, support groups and peer networks that reduce isolation and share lived wisdom.
+6. Promote accessibility and inclusion, ensuring our recommendations cover diverse languages, cultures and disability needs.
+7. Encourage collaboration between clinicians, technologists and people with lived experience, nurturing innovation in mental‑health care.
+8. Facilitate community feedback and co‑creation, inviting anyone to suggest improvements, new resources or share personal learnings.
+9. Showcase offline and local services – from therapy groups to community drop‑ins – recognising that digital tools are only part of the picture.
+10. Track innovations in adjacent fields, like wearables and biofeedback devices, that could enhance emotional regulation and recovery.
+
+### About the Dual Diagnosis Hub
+
+The Dual Diagnosis Hub is a mission‑driven, not‑for‑profit LERO started by and for people with complex needs. Many of us have experienced some combination of addiction, mental‑health challenges, dual diagnosis, adverse childhood experiences (ACEs) or trauma in adulthood. We know firsthand how overwhelming it can be to navigate those issues while trying to find trustworthy support. That’s why we built this Hub: to bridge the gap between those challenges and the apps, tools, courses, communities, worksheets, workbooks and support networks that can make a real difference. Our ethos is grounded in lived experience, peer leadership and evidence‑based practice.
+
+### How You Can Engage
+
+* **Contribute:** suggest resources, tools and communities that have helped you, or report outdated links.
+* **Collaborate**: if you’re a researcher, developer or clinician working on dual-diagnosis tools, get in touch to explore partnerships.
+* **Stay informed:** follow our anti‑stigma campaigns, webinars and educational posts to keep the conversation moving forward.
+* **Support us:** as a not‑for‑profit, we rely on community involvement – whether by sharing this repository, volunteering expertise or donating to help us expand.
+
+Together, we can build a richer, more inclusive ecosystem of support for everyone living with BPD/EUPD and dual diagnoses – proving that recovery and growth are not only possible but within reach.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+
+
 <!-- TABLE OF CONTENTS -->
 ## Table of Contents:
   <ol>
@@ -245,49 +288,6 @@
     <li><a href="#useful-content--resources">Useful Content & Resources</a></li>
     <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
-
-
-
-
-
-<!-- ABOUT THE PROJECT -->
-## About The Project
-
-Welcome to the Awesome BPD/EUPD Resources repository. Curated by the Dual Diagnosis Hub – a not‑for‑profit Lived Experience Recovery Organisation (LERO) – this project exists to connect people living with Borderline/Emotionally Unstable Personality Disorder and those who support them with the tools, communities and knowledge they need to build better lives. Whether you’re navigating mental-health challenges alongside addiction, childhood ACEs or adult trauma, you’ll find guidance tailored to your reality.
-
-### Our mission is multi‑layered:
-
-1. Spotlight the best free and commercial resources for people with BPD/EUPD, including apps, workbooks, courses and crisis tools.
-2. Highlight resources for friends, family members and carers, offering clear guidance to help loved ones understand, support and set healthy boundaries.
-3. Champion anti‑stigma campaigns and education, because changing public perceptions is critical to recovery and inclusion.
-4. Map and explain app types and digital platforms that aid emotional regulation, tracking, mindfulness and self‑help.
-5. Connect people with safe, moderated online communities, support groups and peer networks that reduce isolation and share lived wisdom.
-6. Promote accessibility and inclusion, ensuring our recommendations cover diverse languages, cultures and disability needs.
-7. Encourage collaboration between clinicians, technologists and people with lived experience, nurturing innovation in mental‑health care.
-8. Facilitate community feedback and co‑creation, inviting anyone to suggest improvements, new resources or share personal learnings.
-9. Showcase offline and local services – from therapy groups to community drop‑ins – recognising that digital tools are only part of the picture.
-10. Track innovations in adjacent fields, like wearables and biofeedback devices, that could enhance emotional regulation and recovery.
-
-### About the Dual Diagnosis Hub
-
-The Dual Diagnosis Hub is a mission‑driven, not‑for‑profit LERO started by and for people with complex needs. Many of us have experienced some combination of addiction, mental‑health challenges, dual diagnosis, adverse childhood experiences (ACEs) or trauma in adulthood. We know firsthand how overwhelming it can be to navigate those issues while trying to find trustworthy support. That’s why we built this Hub: to bridge the gap between those challenges and the apps, tools, courses, communities, worksheets, workbooks and support networks that can make a real difference. Our ethos is grounded in lived experience, peer leadership and evidence‑based practice.
-
-### How You Can Engage
-
-* **Contribute:** suggest resources, tools and communities that have helped you, or report outdated links.
-* **Collaborate**: if you’re a researcher, developer or clinician working on dual-diagnosis tools, get in touch to explore partnerships.
-* **Stay informed:** follow our anti‑stigma campaigns, webinars and educational posts to keep the conversation moving forward.
-* **Support us:** as a not‑for‑profit, we rely on community involvement – whether by sharing this repository, volunteering expertise or donating to help us expand.
-
-Together, we can build a richer, more inclusive ecosystem of support for everyone living with BPD/EUPD and dual diagnoses – proving that recovery and growth are not only possible but within reach.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-
-
-
 
 
 
